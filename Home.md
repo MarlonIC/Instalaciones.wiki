@@ -12,8 +12,8 @@ Escribir el siguiente comando para visualizar los errores de sintaxis
 
 Para corregir el mensaje de advertencia abrir el archivo de configuracion  
 `$ vi /etc/apache2/apache2.conf`  
+`Y escribir en la ultima linea "ServerName nombre_del_dominio_o_IP"`  
 
-Y escribir en la ultima linea "ServerName nombre_del_dominio_o_IP"  
 Reiniciar o Recargar el servicio  
 `$ service apache2 reload`  
 
