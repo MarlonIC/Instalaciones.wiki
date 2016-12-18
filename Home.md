@@ -1,8 +1,8 @@
-Instalacion de LAMP enUbuntu
-- Ingresar como usuario root
+##Instalacion de LAMP enUbuntu
+Ingresar como usuario root
 `$ sudo`
 `$ apt-get update`
-Instalacion de Apache2
+###Instalacion de Apache2
 `$ apt-get install apache2`
 Escribir el siguiente comando para visualizar los errores de sintaxis
 `$ sudo apache2ctl configtest`
@@ -14,7 +14,7 @@ Reiniciar o Recargar el servicio
 Volver a ingresar el comando y ya no se visualizara el error de sintaxis
 `$ sudo apache2ctl configtest`
 
-Ajustar el Firewall para permitir el trafico Web
+###Ajustar el Firewall para permitir el trafico Web
 Instalar el Firewall UFW
 `$ apt-get install ufw`
 Visualizar si UFW tiene un perfil de aplicación para Apache
@@ -24,7 +24,7 @@ Si observa el perfil Apache Full, deberia mostrar que habilita el tráfico a los
 Permitir el trafico entrante para este perfil
 `$ sudo ufw allow in "Apache Full"`
 
-Instalacion de Mysql 
+###Instalacion de Mysql 
 Para instalar Mysql correr el siguiente comando
 `$ sudo apt-get install mysql-server`
 El siguiente comando sirve para configurar la seguridad en Mysql
@@ -32,6 +32,6 @@ El siguiente comando sirve para configurar la seguridad en Mysql
 Para acceder a mysql mediante consola escribir el siguiente comando y luego escribir la contraseña
 `$ mysql -u nombre_usuario -p`
 
-Instalacion de PHP
+###Instalacion de PHP
 El comando siguiente instala PHP, la libreria para interactuar con el servidor Apache2, la libreria de encriptacion y la libreria para interactuar con Mysql
 `$ sudo apt-get install php7.0 libapache2-mod-php7.0 php7.0-mcrypt php7.0-mysql`
