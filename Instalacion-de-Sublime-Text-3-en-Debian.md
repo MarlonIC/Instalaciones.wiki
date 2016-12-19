@@ -1,4 +1,3 @@
-#Instalacion de Sublim Text 3 en Debian (Desktop Mate)
 Abrimos la pagina oficial de sublim text 3: https://www.sublimetext.com/3 y descargamos el paquete de acuerdo a nuestra arquitectura.
 
 Obtenemos Sublim text 3 con el siguiente comando:  
