@@ -3,19 +3,24 @@ Abrimos la pagina oficial de sublim text 3: https://www.sublimetext.com/3 y desc
 Obtenemos Sublim text 3 con el siguiente comando:  
 `$ wget https://download.sublimetext.com/sublime_text_3_build_3124_x64.tar.bz2`
 
+
 Descomprimimos el archivo:  
 `$ tar xvf sublime_text_3_build_3124_x64.tar.bz2`  
 
+
 Movemos la carpeta  
 `$ mv sublime_text_3 /opt/sublime-text-3/`
+
 
 Establecemos enlaces entre algunos archivos  
 `$ ln -s /opt/sublime-text-3 /usr/local/sublime-text-3`  
 `$ ln -s /usr/local/sublime-text-3/sublime_text /usr/local/bin/sublime_text`  
 
+
 Nos dirigimos a la siguiente carpeta y creamos un archivo "sublime.desktop":  
 `$ cd /usr/share/applications/`  
 `$ touch sublime.desktop`  
+
 
 Escribimos en el archivo:
 
